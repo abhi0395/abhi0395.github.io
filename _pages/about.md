@@ -19,7 +19,7 @@ header:
 
 Hi, My name is Abhijeet Anand (Hindi: अभिजीत आनंद, pronounced *UH-B-h-ee-J-EE-T aa-nund*).  
 
-I am currently an independent postdoctoral fellow at the [Inter-University Centre for Astronomy and Astrophysics (IUCAA)](https://en.wikipedia.org/wiki/Inter-University_Centre_for_Astronomy_and_Astrophysics) and, since February 2026, an affiliate scientist at [Lawrence Berkeley National Laboratory](https://en.wikipedia.org/wiki/Lawrence_Berkeley_National_Laboratory). In 2026, I was awarded the Max Planck-India Mobility Grant by the Max Planck Society to support annual research visits to the Max Planck Institute for Astrophysics (MPA) and to strengthen long-term collaborations between IUCAA and MPA.
+I am currently an independent postdoctoral fellow at the [Inter-University Centre for Astronomy and Astrophysics (IUCAA)](https://en.wikipedia.org/wiki/Inter-University_Centre_for_Astronomy_and_Astrophysics) and, since February 2026, an affiliate postdoctoral scientist at [Lawrence Berkeley National Laboratory](https://en.wikipedia.org/wiki/Lawrence_Berkeley_National_Laboratory). In 2026, I was awarded the Max Planck-India Mobility Grant by the Max Planck Society to support annual research visits to the Max Planck Institute for Astrophysics (MPA) and to strengthen long-term collaborations between IUCAA and MPA.
 
 Previously, I was  Postdoctoral Fellow at Lawrence Berkeley National Laboratory from September 2022 to October 2025. I am also a [builder](www.desi.lbl.gov/collaboration/desi-builders/) at [Dark Energy Spectroscopic Instrument (DESI)](https://www.desi.lbl.gov/). I was awarded buildership status for my outstanding contributions to the data systems operations.
 
@@ -40,6 +40,9 @@ I’ll be very happy to hear from you!
 
 ## Latest News
 
+- **Sep 2026:** Submitted our paper on the cosmic evolution of cold gas traced by neutral sodium absorbers ([Paper](https://arxiv.org/abs/2609.26794)).
+- **Sep 2026:** Gave an invited seminar at the Indian Institute of Technology, Indore.  
+- **May 2026:** Gave an invited seminar at the Presidency University, Kolkata.  
 - **May 2026:** Awarded the Max Planck-India Mobility Grant by the Max Planck Society to support annual research visits to the Max Planck Institute for Astrophysics.
 - **Mar 2026:** Released v1.1.0 of [nmfqsofit](https://github.com/abhi0395/nmfqsofit).
 - **Feb 2026:** Became an affiliate scientist at Lawrence Berkeley National Lab, USA.
