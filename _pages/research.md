@@ -99,23 +99,40 @@ Right: Intergalactic Metallicity measured from DESI quasars. Both panels span ~3
 
 Our analysis revealed that the abundance of triply ionized carbon increased by a factor of $\sim 3.8$ as the universe evolved. Interestingly, this redshift-dependent trend closely mirrors that of He II photoheating, hinting at a shared origin driven by galaxies and quasars that power the cosmic ultraviolet background (UVB). This work highlights the critical role of galaxies and AGN in ionizing carbon to high states in the intergalactic medium (IGM). Our catalog will serve as a valuable resource for future studies of galaxy–absorber correlations, especially around $z \sim 1.5 $ —a key epoch near cosmic noon—offering new insights into the warm-phase gas in galactic halos and the cosmic metal cycle.
 
-**<u>2. A comprehensive analysis of metal mass densities in the Universe</u>**
+**<u>2. The first blind survey of intervening Na I absorbers</u>**
 
-In another ongoing work <span style="color:blue">(Anand+ in prep.)</span> that I am leading, I am expanding the cosmic mass density analysis to several metal species. My goal is to present the most comprehensive analysis of the cosmic evolution of metal mass densities in the Universe from  \( z = 4.5 \) to \( z = 1.4 \) using large spectroscopic surveys. I will provide the tightest constraints on the metallicity in the IGM for the first time using survey data.
+In recent work (Anand & Muzahid 2026), I carried out the first large blind survey of intervening neutral sodium (Na I) absorbers using DESI DR1 quasar spectra. We identified more than 3,600 systems over ($0.01<z<0.27$) and measured, for the first time, the incidence and cosmic mass density of Na I absorbers. We find that their incidence increases by a factor of ($\sim3.4$) toward the present day, providing a new view of the evolution of dense, well-shielded neutral gas in the low-redshift Universe.
+
+<div style="display:flex; justify-content:center; gap:2%; align-items:center;">
+  <img src="/images/nai_work/dN_dX_NaI_absorbers_split_EW_bins_and_full.png"
+       style="width:45%; border:1;">
+  <img src="/images/nai_work/Omega_NaI_absorbers.png"
+       style="width:45%; border:1;">
+</div>
+
+<figcaption>
+  Left: Cosmic incidence of Na I absorbers from DESI quasars.
+  Right: Cosmic mass density of Na I absorbers from DESI quasars.
+  Both panels span ~2.5 billion years.
+</figcaption>
+
+Both the incidence and cosmic mass density increase steadily toward low redshift, while the equivalent-width distribution changes little. This suggests that the evolution is driven mainly by an increasing abundance or effective cross-section of Na I-bearing gas, rather than by a large change in the typical strength of individual absorbers.
 
 ## **<u>Machine Learning and Data Science Methods</u>**
 
 ### **<u>1. nmfqsofit: NMF-based Quasar Continuum Fitter</u>**
 
-[nmfqsofit](https://github.com/abhi0395/nmfqsofit) is a Python-based pipeline for modeling the intrinsic continua of quasars observed in low or mid-resolution spectroscopic surveys such as SDSS, DESI, WEAVE, 4MOST, HST, PFS etc. Accurate continuum modeling is a key step in quasar absorption-line studies, where the observed flux must be compared against the underlying quasar emission to identify and measure absorption features.
+[nmfqsofit](https://github.com/abhi0395/nmfqsofit) is a Python-based pipeline for modeling the intrinsic continua of quasars observed in low- and medium-resolution spectroscopic surveys such as SDSS, DESI, WEAVE, 4MOST, HST, and PFS. Accurate continuum modeling is a key step in quasar absorption-line studies, where the observed flux must be compared with the underlying quasar emission to identify and measure absorption features.
 
-The pipeline uses [Non-negative Matrix Factorization (NMF)](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization) to construct quasar continua from a set of [NMF eigenspectra](https://github.com/abhi0395/nmfeigenspectra). In [(Anand et al. 2021)](https://arxiv.org/abs/2103.15842) and [(Anand et al. 2026, in prep.)](Anand et al. 2026, in prep.), I developed an automated NMF-based continuum-fitting framework and built high-fidelity eigenspectra using SDSS DR16 quasars. These basis vectors can be used to model continua for SDSS-like quasar spectra, including data from DESI, WEAVE, and other large spectroscopic surveys.
+The pipeline uses [Non-negative Matrix Factorization (NMF)](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization) to reconstruct quasar continua from a set of [NMF eigenspectra](https://github.com/abhi0395/nmfeigenspectra). In [Anand et al. (2021)](https://arxiv.org/abs/2103.15842) and Anand et al. (2026, in prep.), I developed an automated NMF-based continuum-fitting framework that is largely survey agnostic and can be applied to low- and medium-resolution quasar spectra from current and upcoming spectroscopic surveys.
 
-
-<p float="center" style="text-align: center;">
-  <img src="/images/mgii_work/spec.png" style="width:80%; border:1; display:block">
-  <figcaption>Quasar spectra (black) with NMF continuum (red) and detected MgII absorbers (Anand et al. 2021)</figcaption>
-</p>
+<div style="text-align:center;">
+  <img src="/images/nai_work/tid_39628215160934802_spec.png"
+       style="width:100%; max-width:1000px; display:block; margin:0 auto;">
+  <figcaption style="text-align:center; margin-top:6px;">
+    An example DESI DR1 quasar spectrum (blue) with the reconstructed NMF continuum (red).
+  </figcaption>
+</div>
 
 `nmfqsofit` is highly optimized and parallelized, allowing thousands of quasar spectra to be processed within minutes. The code supports flexible continuum fitting, masking of absorption features, iterative refinement, and large-scale batch processing. It has been tested and validated on nearly **1 million quasars from SDSS DR16** and approximately **1.5 million quasars from DESI**, making it suitable for both individual spectral analysis and large absorber-catalog construction. The red curve in the figure above shows an example of the fitted quasar continuum.
 

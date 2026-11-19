@@ -15,7 +15,7 @@ header:
 I developed an automated absorber detection pipeline, [**qsoabsfind**](https://github.com/abhi0395/qsoabsfind), which uses a matched-kernel convolution technique and adaptive signal-to-noise criteria.  
 The pipeline is designed for high-performance analysis and can run in parallel on thousands of quasars simultaneously, significantly reducing the absorber search time.  
 
-- Latest release: [v2.0.1](https://github.com/abhi0395/qsoabsfind/releases)  
+- Latest release: [v2.1.0](https://github.com/abhi0395/qsoabsfind/releases)  
 - Features: multi-ion support, robust absorber selection, equivalent width measurements and error estimations.
 
 ---
@@ -34,7 +34,14 @@ As part of DESI, I developed the first large-scale **C IV absorber catalog** bas
 
 This catalog contains over 33,000 CIV systems, enabling statistical measurements of absorber incidence, equivalent width distributions, and cosmic mass density evolution.  
 
-*Future Work:* A DR2 C IV absorber catalog will be released in future — stay tuned, as I will share the link here once available.  
+*Future Work:* A DR2 C IV absorber catalog will be released in future — stay tuned, as I will share the link here once available. 
+
+## Na I Absorber Catalog
+I developed the first ever large-scale **Na I absorber catalog** based on DESI DR1 quasar spectra.  
+
+This catalog contains over 3600 Na I systems, enabling first statistical measurements of absorber incidence, equivalent width distributions, and cosmic mass density evolution.  
+
+*Future Work:* The absorber catalog will be released in future — stay tuned, as I will share the link here once available. 
 
 # Redshift Fitter for Large Surveys
 
