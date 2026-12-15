@@ -39,15 +39,17 @@ Contact me at <span style="color:blue">abhijeet.anand[at]iucaa.in</span>
 I’ll be very happy to hear from you!
 
 ## Latest News
-
-- **Sep 2026:** Submitted our paper on the cosmic evolution of cold gas traced by neutral sodium absorbers ([Paper](https://arxiv.org/abs/2609.26794)).
-- **Sep 2026:** Gave an invited seminar at the Indian Institute of Technology, Indore.  
-- **May 2026:** Gave an invited seminar at the Presidency University, Kolkata.  
+- **Dec 2026:** Gave an invited CGM seminar at ESO, Garching, Germany (Dec 4).
+- **Dec 2026:** Na I paper got accepted in the Astrophysical Journal (Dec 1).
+- **Dec 2026:** Gave an invited cosmology seminar at Max Planck Institute for Astrophysics, Garching, Germany (Dec 1). 
+- **Sep 2026:** Submitted our paper on the cosmic evolution of cold gas traced by neutral sodium absorbers ([Paper](https://arxiv.org/abs/2609.26794)) (Sep 22).
+- **Sep 2026:** Gave an invited seminar at the Indian Institute of Technology, Indore (9 Sep).  
+- **May 2026:** Gave an invited seminar at the Presidency University, Kolkata (22 May).  
 - **May 2026:** Awarded the Max Planck-India Mobility Grant by the Max Planck Society to support annual research visits to the Max Planck Institute for Astrophysics.
 - **Mar 2026:** Released v1.1.0 of [nmfqsofit](https://github.com/abhi0395/nmfqsofit).
 - **Feb 2026:** Became an affiliate scientist at Lawrence Berkeley National Lab, USA.
 - **Jan 2026:** Released v2.0.0 of [qsoabsfind](https://github.com/abhi0395/qsoabsfind).
-- **Dec 2025:** Joined IUCAA, Pune as an independent postdoctoral fellow.
+- **Dec 2025:** Joined IUCAA, Pune as an independent postdoctoral fellow (Dec 18).
 - **Aug 2025:** The [DESI Collaboration](https://www.desi.lbl.gov/) received the prestigious 2026 [AAS Berkeley Prize](https://aas.org/press/desi-collaboration-receive-2026-berkeley-prize) for meritorious research publications.  
 - **Jul 2025:** Our DESI Year 1 and 3 CIV absorber catalog paper was accepted in *The Astrophysical Journal*. Read more [here](https://arxiv.org/abs/2504.20299).  
 - **Jun 2025:** Awarded [DESI Builder Status](https://www.desi.lbl.gov/collaboration/desi-builders/) for *outstanding contributions to the data systems operations*.  
