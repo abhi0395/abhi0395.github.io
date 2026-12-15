@@ -20,6 +20,7 @@ The pipeline is designed for large spectroscopic surveys and optimized for high-
 - **Latest release:** [v1.2.0](https://github.com/abhi0395/nmfqsofit/tags)
 - **Features:** NMF and NNLS coefficient fitting, automated eigenspectra selection, iterative absorption masking, multiscale continuum refinement, and parallel processing.
 - **Eigenspectra:** Version-controlled [NMF eigenspectra](https://github.com/abhi0395/nmfeigenspectra) constructed from SDSS DR14 and DESI DR1 quasar spectra.
+
 ---
 
 ## qsoabsfind
