@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "Abhijeet Anand, PhD"
   avatar           : "profile3.jpg"
-  bio              : "Postdoctoral Fellow at IUCAA Pune"
+  bio              : "Postdoctoral Fellow at IUCAA, Pune & Affiliate Postdoc at LBNL"
   location         : "Pune, India"
-  employer         : 
+  employer         :
   #pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    :  "https://scholar.google.com/citations?hl=en&user=MfOuq1IAAAAJ"
   #email            :  ""
@@ -106,7 +106,7 @@ author:
   orcid            : # "https://orcid.org/0000-0003-2923-1585"
   pinterest        :
   soundcloud       :
-  stackoverflow    : 
+  stackoverflow    :
   steam            :
   tumblr           :
   twitter          : "aanand_03"
