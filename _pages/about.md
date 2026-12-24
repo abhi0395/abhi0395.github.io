@@ -34,6 +34,7 @@ Contact me at <span style="color:blue">abhijeet.anand[at]iucaa.in</span>
 I’ll be very happy to hear from you!
 
 ## Latest News
+- **Dec 2026:** Submitted our [paper](https://arxiv.org/abs/2612.29562) on cool and warm gas around galaxies using DESI spectroscopy, connecting metal absorption measurements with baryon distributions inferred from the kinematic Sunyaev–Zel'dovich (kSZ) effect (Dec 17).
 - **Dec 2026:** Gave an invited CGM seminar at ESO, Garching, Germany (Dec 4).
 - **Dec 2026:** [Na I paper](https://arxiv.org/abs/2609.26794) got accepted in the Astrophysical Journal (Dec 1).
 - **Dec 2026:** Gave an invited cosmology seminar at Max Planck Institute for Astrophysics, Garching, Germany (Dec 1). 

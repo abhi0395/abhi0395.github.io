@@ -80,9 +80,11 @@ Despite the hot ICM, our analysis shows a significant covering fraction ($3-5\%$
 
 Furthermore, I also investigated the connection between MgII absorbers and the member galaxies of the cluster. Cross-correlating MgII absorption with photo-z selected cluster member galaxies from DESI reveals a statistically significant connection. The median projected distance between MgII absorbers and the nearest cluster member is $\sim200$ kpc, compared to $\sim 500$ kpc in random mocks with the same galaxy density profiles. We do not find a correlation between MgII strength and the star formation rate of the closest cluster neighbor (See figure on the right). This suggests that cool gas in clusters, as traced by MgII absorption, is (i) associated with satellite galaxies, (ii) dominated by cold gas clouds in the intracluster medium rather than by the interstellar medium of galaxies, and (iii) may originate in part from gas stripped from these cluster satellites in the past.
 
-**<u>3. Multiphase Halo Gas of Star-Forming Galaxies at $z \sim 1.5$</u>**
+**<u>3. Probing the Multiphase Circumgalactic Medium with Galaxy and Quasar Spectroscopy</u>**
 
-Currently, I am using a combination of quasars and intermediate-redshift $z\sim 1.5$ galaxies to study absorption produced by cool and warm gas, traced by Mg II and C IV absorbers, respectively. To enable this, I am developing a stacking-based method to detect faint absorption signals in quasar spectra using data from the DESI experiment <span style="color:blue">(Anand+ in prep.)</span>. Previously, the lack of a sufficiently large galaxy sample at this key redshift made such a study unfeasible. This work will help fill that gap and provide new insights into the multiphase circumgalactic medium around star-forming galaxies at cosmic noon.
+Using spectroscopic data from DESI Data Release 1, I study the distribution and kinematics of cool and warm gas around galaxies, traced by Mg II, Fe II, and C IV absorption. In our recent work [Anand & Hadzhiyska et al. (2026)](https://arxiv.org/abs/2612.29562), we present the first measurement of circumgalactic metal absorption using DESI galaxy spectra as background sources. By stacking 1.8 million galaxy and quasar spectra, we demonstrate that background galaxies provide a powerful complementary probe of the circumgalactic medium, substantially increasing the number of available sightlines.
+
+We trace metal-enriched gas around both passive and star-forming galaxies from the inner halo to megaparsec scales, investigate its kinematics and connection to neighboring halos, and compare its spatial distribution with that of ionized gas inferred from kinematic Sunyaev–Zel'dovich (kSZ) measurements. This work opens new opportunities for studying the multiphase circumgalactic medium and the cosmic baryon and metal cycles with DESI and future large spectroscopic surveys.
 
 ## **<u>Cosmic Metal Evolution with Large Spectroscopic Surveys</u>**
 
@@ -101,7 +103,7 @@ Our analysis revealed that the abundance of triply ionized carbon increased by a
 
 **<u>2. The first blind survey of intervening Na I absorbers</u>**
 
-In recent work (Anand & Muzahid 2026), I carried out the first large blind survey of intervening neutral sodium (Na I) absorbers using DESI DR1 quasar spectra. We identified more than 3,600 systems over ($0.01<z<0.27$) and measured, for the first time, the incidence and cosmic mass density of Na I absorbers. We find that their incidence increases by a factor of ($\sim3.4$) toward the present day, providing a new view of the evolution of dense, well-shielded neutral gas in the low-redshift Universe.
+In recent work ([Anand & Muzahid 2026](https://arxiv.org/abs/2609.26794), *ApJ accepted*), I carried out the first large blind survey of intervening neutral sodium (Na I) absorbers using DESI DR1 quasar spectra. We identified more than 3,600 systems over ($0.01<z<0.27$) and measured, for the first time, the incidence and cosmic mass density of Na I absorbers. We find that their incidence increases by a factor of ($\sim3.4$) toward the present day, providing a new view of the evolution of cold, dense, well-shielded neutral gas in the low-redshift Universe.
 
 <div style="display:flex; justify-content:center; gap:2%; align-items:center;">
   <img src="/images/nai_work/dN_dX_NaI_absorbers_split_EW_bins_and_full.png"
