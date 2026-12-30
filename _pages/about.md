@@ -34,11 +34,11 @@ Contact me at <span style="color:blue">abhijeet.anand[at]iucaa.in</span>
 I’ll be very happy to hear from you!
 
 ## Latest News
-- **Dec 2026:** Submitted our [paper](https://arxiv.org/abs/2612.29562) on cool and warm gas around galaxies using DESI spectroscopy, connecting metal absorption measurements with baryon distributions inferred from the kinematic Sunyaev–Zel'dovich (kSZ) effect (Dec 17).
+- **Dec 2026:** Submitted new [paper](https://arxiv.org/abs/2612.29562) on cool and warm gas around galaxies using DESI spectroscopy, connecting metal absorption measurements with baryon distributions inferred from the kinematic Sunyaev–Zel'dovich (kSZ) effect (Dec 17).
 - **Dec 2026:** Gave an invited CGM seminar at ESO, Garching, Germany (Dec 4).
-- **Dec 2026:** [Na I paper](https://arxiv.org/abs/2609.26794) got accepted in the Astrophysical Journal (Dec 1).
 - **Dec 2026:** Gave an invited cosmology seminar at Max Planck Institute for Astrophysics, Garching, Germany (Dec 1). 
-- **Sep 2026:** Submitted our paper on the cosmic evolution of cold gas traced by neutral sodium absorbers ([Paper](https://arxiv.org/abs/2609.26794)) (Sep 22).
+- **Dec 2026:** [Na I paper](https://arxiv.org/abs/2609.26794) got accepted in the Astrophysical Journal (Dec 1).
+- **Sep 2026:** Submitted [first blind survey of neutral sodium absorbers (Na I) paper](https://arxiv.org/abs/2609.26794). Na I traces dense, cold neutral gas in the Universe (Sep 22).
 - **Sep 2026:** Gave an invited seminar at the Indian Institute of Technology, Indore (9 Sep).  
 - **May 2026:** Gave an invited seminar at the Presidency University, Kolkata (22 May).  
 - **May 2026:** Awarded the Max Planck-India Mobility Grant by the Max Planck Society to support annual research visits to the Max Planck Institute for Astrophysics.
